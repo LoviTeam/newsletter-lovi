@@ -1,0 +1,45 @@
+<svg viewBox="0 0 496 348" xmlns="http://www.w3.org/2000/svg" width="496" height="348">
+<rect width="496" height="348" fill="#F4F7FB" rx="10"/>
+<rect x="16" y="16" width="464" height="316" fill="white" rx="8" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="16" y="16" width="464" height="54" fill="#0F2443" rx="8"/>
+<rect x="16" y="48" width="464" height="22" fill="#0F2443"/>
+<circle cx="42" cy="43" r="14" fill="#1E97FF"/>
+<text x="42" y="48" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="11" font-weight="bold">JL</text>
+<text x="64" y="38" fill="white" font-family="Arial,sans-serif" font-size="13" font-weight="bold">Jorge López</text>
+<text x="64" y="52" fill="#8BAFD4" font-family="Arial,sans-serif" font-size="11">Support agent</text>
+<rect x="390" y="26" width="72" height="22" fill="#C0392B" rx="4"/>
+<text x="426" y="41" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="11" font-weight="bold">Delete</text>
+<rect x="24" y="78" width="448" height="46" fill="#FFF8E1" rx="6" stroke="#F9A825" stroke-width="1"/>
+<text x="38" y="97" fill="#E65100" font-family="Arial,sans-serif" font-size="11" font-weight="bold">&#9888; Warning: this user has 3 active chats assigned.</text>
+<text x="38" y="113" fill="#E65100" font-family="Arial,sans-serif" font-size="11">Reassign them before confirming deletion or they will be lost.</text>
+<text x="24" y="145" fill="#5B6B80" font-family="Arial,sans-serif" font-size="11" font-weight="bold">ACTIVE CHATS</text>
+<rect x="24" y="152" width="448" height="36" fill="#F8FAFC" rx="6" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="40" cy="170" r="8" fill="#25D366"/>
+<text x="40" y="174" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">W</text>
+<text x="56" y="167" fill="#0F2443" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Sarah K.</text>
+<text x="56" y="180" fill="#5B6B80" font-family="Arial,sans-serif" font-size="10">WhatsApp · In progress</text>
+<rect x="390" y="160" width="74" height="18" fill="#E8F4FF" rx="3"/>
+<text x="427" y="173" text-anchor="middle" fill="#1E97FF" font-family="Arial,sans-serif" font-size="10" font-weight="bold">In progress</text>
+<rect x="24" y="192" width="448" height="36" fill="#F8FAFC" rx="6" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="40" cy="210" r="8" fill="#0F2443"/>
+<text x="40" y="214" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">W</text>
+<text x="56" y="207" fill="#0F2443" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Marc D.</text>
+<text x="56" y="220" fill="#5B6B80" font-family="Arial,sans-serif" font-size="10">Web widget · Awaiting reply</text>
+<rect x="390" y="200" width="74" height="18" fill="#E8F4FF" rx="3"/>
+<text x="427" y="213" text-anchor="middle" fill="#1E97FF" font-family="Arial,sans-serif" font-size="10" font-weight="bold">Awaiting</text>
+<rect x="24" y="232" width="448" height="36" fill="#F8FAFC" rx="6" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="40" cy="250" r="8" fill="#25D366"/>
+<text x="40" y="254" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="8" font-weight="bold">W</text>
+<text x="56" y="247" fill="#0F2443" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Ana R.</text>
+<text x="56" y="260" fill="#5B6B80" font-family="Arial,sans-serif" font-size="10">WhatsApp · In progress</text>
+<rect x="390" y="240" width="74" height="18" fill="#E8F4FF" rx="3"/>
+<text x="427" y="253" text-anchor="middle" fill="#1E97FF" font-family="Arial,sans-serif" font-size="10" font-weight="bold">In progress</text>
+<text x="24" y="287" fill="#334155" font-family="Arial,sans-serif" font-size="12">Reassign all chats to</text>
+<rect x="150" y="274" width="210" height="28" fill="white" rx="5" stroke="#CBD5E0" stroke-width="1"/>
+<text x="162" y="292" fill="#5B6B80" font-family="Arial,sans-serif" font-size="12">Select agent…</text>
+<text x="350" y="292" fill="#5B6B80" font-family="Arial,sans-serif" font-size="14">&#9660;</text>
+<rect x="24" y="313" width="104" height="30" fill="white" rx="5" stroke="#CBD5E0" stroke-width="1"/>
+<text x="76" y="332" text-anchor="middle" fill="#334155" font-family="Arial,sans-serif" font-size="12">Cancel</text>
+<rect x="340" y="313" width="136" height="30" fill="#1E97FF" rx="5"/>
+<text x="408" y="332" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Reassign and delete</text>
+</svg>
